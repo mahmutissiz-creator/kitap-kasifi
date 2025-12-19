@@ -1,0 +1,8 @@
+{
+  "name": "Kitap Kaşifi - İnteraktif Okuma Serüveni",
+  "description": "Öğrenciler ve öğretmenler için tasarlanmış, ilerleme takibi, ödüller ve AI destekli okuma asistanı içeren oyunlaştırılmış okuma platformu.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
